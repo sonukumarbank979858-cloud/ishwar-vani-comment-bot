@@ -6,7 +6,7 @@ permissions: {contents: write}
 concurrency: {group: bot, cancel-in-progress: false}
 jobs:
   run:
-        runs-on: [self-hosted, lns-agent-in]
+    runs-on: [self-hosted, lns-agent-in]
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
